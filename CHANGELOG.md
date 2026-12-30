@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-30
+
+- Added Reveries and WiseGuy to Tools and Apps (Free).
+
 ## 2026-12-20
 
 - Added a bilingual Obsidian vault, a guide to personal data portability, and six tools for capturing and retrieving notes.
